@@ -1,0 +1,2 @@
+# satildi
+SATILDI! Masayı Kur
